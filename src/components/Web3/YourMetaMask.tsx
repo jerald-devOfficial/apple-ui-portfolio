@@ -74,7 +74,7 @@ const YourMetaMask = () => {
               <li>
                 Allow{' '}
                 <code className="text-violet-600 dark:text-violet-400">
-                  jeraldbaroro.xyz
+                  jeraldbaroro.com
                 </code>{' '}
                 to have read-only access to your profile
               </li>
