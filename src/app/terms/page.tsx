@@ -19,7 +19,7 @@ export default function TermsOfService() {
                 1. Agreement to Terms
               </h2>
               <p>
-                By accessing and using https://jeraldbaroro.xyz (&ldquo;the
+                By accessing and using https://jeraldbaroro.com (&ldquo;the
                 Website&rdquo;), you agree to be bound by these Terms of
                 Service.
               </p>

@@ -22,7 +22,7 @@ export default function PrivacyPolicy() {
                 This Privacy Policy describes how JB Portfolio
                 (&ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;)
                 collects, uses, and protects your information when you use our
-                website at https://jeraldbaroro.xyz.
+                website at https://jeraldbaroro.com.
               </p>
             </section>
 

@@ -27,7 +27,7 @@ type ProxyFn = (
 const handleProxy = proxy as unknown as ProxyFn
 
 const requestFor = (pathname: string) =>
-  new NextRequest(new URL(pathname, 'https://jeraldbaroro.xyz'))
+  new NextRequest(new URL(pathname, 'https://jeraldbaroro.com'))
 
 const dummyEvent = {} as NextFetchEvent
 
@@ -42,7 +42,7 @@ const runProxy = async (pathname: string) => {
 }
 
 const locationOf = (response: Response) =>
-  new URL(response.headers.get('location') ?? '', 'https://jeraldbaroro.xyz')
+  new URL(response.headers.get('location') ?? '', 'https://jeraldbaroro.com')
     .pathname
 
 describe('proxy auth gate', () => {

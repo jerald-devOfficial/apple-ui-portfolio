@@ -33,7 +33,7 @@ export const fetchEtherscanJson = async (params: Record<string, string>) => {
     cache: 'no-store',
     headers: {
       Accept: 'application/json',
-      'User-Agent': 'jeraldbaroro.xyz eth-proxy'
+      'User-Agent': 'jeraldbaroro.com eth-proxy'
     }
   })
 
